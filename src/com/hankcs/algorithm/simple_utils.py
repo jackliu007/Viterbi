@@ -7,3 +7,10 @@ def count_words(sentence):
 
 def celsius_to_fahrenheit(celsius):
     return (celsius * 9/5) + 32
+
+def fibonacci(n):
+    """Returns the nth Fibonacci number."""
+    a, b = 0, 1
+    for _ in range(n):
+        a, b = b, a + b
+    return a
