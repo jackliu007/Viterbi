@@ -9,7 +9,10 @@ def celsius_to_fahrenheit(celsius):
     return (celsius * 9/5) + 32
 
 def fibonacci(n):
-    """Returns the nth Fibonacci number."""
+    if not isinstance(n, int):
+        raise TypeError("n must be a non-negative integer")
+    if n < 0:
+        raise ValueError("n must be non-negative")
     a, b = 0, 1
     for _ in range(n):
         a, b = b, a + b
